@@ -587,6 +587,9 @@
 - 💿 [Obsidian + AI-plugins](https://obsidian.md/) - A Markdown-based knowledge management with AI plugins.
   - **Free Tier Details:** Obsidian is free, and its AI plugins are usually free. Data is stored locally.
   - **Tags:** `knowledge-management`, `open-source`, `ai-plugins`, `local-data`
+- 💿 [Orkas](https://github.com/Orkas-AI/Orkas) - A local-first desktop workspace that runs AI agents on personal and project files.
+  - **Free Tier Details:** MIT-licensed source; the basic macOS and Windows app is free and requires sign-in. AI features need model access and may incur charges, and provider data handling and terms apply. [License](https://github.com/Orkas-AI/Orkas/blob/main/LICENSE) · [Official pricing](https://orkas.ai/pricing). **Source checked:** 2026-11-28.
+  - **Tags:** `productivity`, `ai-agents`, `open-source`, `local-first`
 - 🎁 [Outlook MailMaestro-plugin](https://www.mailmaestro.ai/) - An AI plugin for Outlook email composition.
   - **Free Tier Details:** The MailMaestro plugin is free. Offers GPT-powered email assistance.
   - **Tags:** `email-assistant`, `productivity`, `free`, `plugin`
