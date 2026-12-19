@@ -141,6 +141,9 @@
   - **Tags:** `video-generation`, `open-weights`, `local-ai`
 
 <div align="right">[ <a href="#contents">back to top</a> ]</div>
+- [aiclip](https://clippingaifree.com/) - Browser-local long-video clipper turning MP4, WebM, or MOV recordings into 9:16 Shorts, Reels, and TikTok clips with local audio-peak detection and zero uploads.
+  - **Free Tier Details:** Free browser tool with no sign-up, no watermark, and zero server uploads (exports up to 60s directly in-browser; outputs copy-ready FFmpeg batch commands for longer clips). **Source checked:** 2026-12-19.
+  - **Tags:** `video-clipping`, `browser-local`, `free`, `no-signup`, `privacy`
 
 ## ✍️ Text & Language
 
