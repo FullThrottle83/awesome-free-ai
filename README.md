@@ -578,6 +578,9 @@
 - 💸 [Microsoft Power Automate](https://powerautomate.microsoft.com/) - A workflow automation for cloud flows.
   - **Free Tier Details:** Provides 6,000 requests per user every 24 hours.
   - **Tags:** `workflow-automation`, `productivity`, `freemium`
+- 🎁 [Momentum AI Policy Playground](https://agents.needmomentum.com/ai-managed-agents/tools/policy-playground/) - Browser-side sandbox of three deterministic AI agent guardrail checks: SQL classification with SHA-256 plan binding, outbound hold and price blocks, and browser taint gating.
+  - **Free Tier Details:** Public web tool running in the browser with no account or signup flow on the page; presets and custom inputs are available immediately. Commercial managed agent services are separate. [Official tool page](https://agents.needmomentum.com/ai-managed-agents/tools/policy-playground/). **Source checked:** 2026-12-18.
+  - **Tags:** `ai-agents`, `governance`, `sandbox`, `free`
 - 💿 [n8n](https://n8n.io/) - An open-source workflow automation tool.
   - **Free Tier Details:** Unlimited workflows and executions when self-hosted. Native AI Agent node supports major LLMs.
   - **Tags:** `workflow-automation`, `open-source`, `self-hosted`, `llm-integration`, `gold-tier`
