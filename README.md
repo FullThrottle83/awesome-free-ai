@@ -629,6 +629,12 @@
 
 ---
 
+- 🎁 [Seb AI](https://sebaioffical.lovable.app) - AI provider with tools/reasoning support.
+  - **Free Tier Details:** Free models: S1Mini, S1, S1Pro, S2, Coder, S3. Premium: S4, S4.1.
+  - **Tags:** `ai-provider`, `llm`, `free`, `reasoning`
+
+---
+
 ## Editorial policy
 
 The inherited 2025 catalog is being rechecked in stages. Old per-tool quotas and license statements should be treated as historical until supported with current first-party sources. A source check is not a hands-on test.
