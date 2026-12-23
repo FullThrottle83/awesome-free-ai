@@ -171,6 +171,9 @@
 - 🎁 [Gemini Notebook (formerly NotebookLM)](https://notebook.google.com/) - Source-grounded research notebooks with summaries and study artifacts.
   - **Free Tier Details:** A no-cost personal tier has limits on notebooks, sources and generated content. Google's [plan comparison](https://notebook.google/plans) documents limits; confidential organizational workflows require a separate data-protection review. **Source checked:** 2026-10-19.
   - **Tags:** `research-assistant`, `source-grounded`, `free-tier`
+- 🎁 [Health Vietnam](https://healthvietnam.com/) - Free clinical reference hub with 60 browser-private calculators, 52 specialty quizzes, 5 installable `SKILL.md` agent skills, and a zero-auth read-only Remote MCP server (12 tools).
+  - **Free Tier Details:** Free public web tools and [Remote MCP endpoint](https://healthvietnam.com/mcp) (no account, key, or payment card required), alongside a [CC BY 4.0 repository](https://github.com/healthvietnam/healthvietnam.com) with 5 agent skills, MCP client configs, localized Methodology Centers, and 134,700+ Vietnam health facility records across 15 languages. Educational reference only; never send PHI to remote AI endpoints. **Source checked:** 2026-12-24.
+  - **Tags:** `mcp-server`, `agent-skills`, `healthcare-reference`, `no-auth`, `free-tier`
 - ⚠️ [Khanmigo for Teachers](https://www.khanmigo.ai/) - AI lesson planning and teaching support from Khan Academy.
   - **Free Tier Details:** [Official educator offering](https://www.khanmigo.ai/pricing) is free for eligible teachers in supported countries; this is **not** an unrestricted free student or parent subscription. **Source checked:** 2026-10-19.
   - **Tags:** `education`, `teacher-only`, `restricted-free`
