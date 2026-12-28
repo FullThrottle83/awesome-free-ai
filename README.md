@@ -140,6 +140,10 @@
   - **Free Tier Details:** Model weights and inference code are available; check each checkpoint's terms and GPU requirements rather than assuming all outputs are unrestricted. [Official repository](https://github.com/Wan-Video/Wan2.2). **Source checked:** 2026-10-19.
   - **Tags:** `video-generation`, `open-weights`, `local-ai`
 
+- ⚠️ [VidTidy](https://vidtidy.cn) - Online AI suite of 13 tools for cleaning up your own videos: subtitle/watermark/region removal, HD restoration and AI authenticity checks.
+  - **Free Tier Details:** Freemium; 50 free credits on signup, further use is credit-based. **Source checked:** 2026-12-28.
+  - **Tags:** `video-editing`, `ai-features`, `freemium`
+
 <div align="right">[ <a href="#contents">back to top</a> ]</div>
 
 ## ✍️ Text & Language
