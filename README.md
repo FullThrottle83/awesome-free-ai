@@ -26,6 +26,7 @@
 | Transcribe audio | [whisper.cpp](https://github.com/ggml-org/whisper.cpp) | Free local implementation; model rights are separate. | [GitHub](https://github.com/ggml-org/whisper.cpp) |
 | Upscale images | [Upscayl](https://github.com/upscayl/upscayl) | Open-source desktop app; typically needs a supported GPU. | [GitHub](https://github.com/upscayl/upscayl) |
 | Automate browsers | [Playwright MCP](https://github.com/microsoft/playwright-mcp) | Open-source server; AI model access is separate. | [Microsoft](https://github.com/microsoft/playwright-mcp) |
+- [Feedvote](https://feedvote.app) - Free tier for public customer feedback boards, roadmaps, and changelogs with 2-way GitHub/Linear/Jira sync.
 
 ## Understanding the labels
 
